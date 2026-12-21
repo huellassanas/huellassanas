@@ -1,108 +1,118 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#52765b">
-<title>Huellas Sanas | Cuidados y bienestar para perros</title>
+<meta name="theme-color" content="#315b45">
+<title>Huellas Sanas | Cuidados caninos a domicilio</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f7f7ef;color:#34483a}
-header{background:#52765b;color:white;text-align:center;padding:30px 16px}
-header h1{font-size:30px;margin:8px}
-header p{margin:5px}
-main{max-width:650px;margin:auto;padding:18px}
-section{background:white;padding:19px;margin:16px 0;border-radius:16px;box-shadow:0 2px 9px #00000012}
-h2{color:#52765b}
-button{background:#52765b;color:white;border:0;border-radius:10px;padding:13px 17px;font-size:16px;width:100%;margin-top:8px}
-input,select,textarea{width:100%;padding:12px;margin:7px 0 13px;border:1px solid #ccd5c9;border-radius:8px;font-size:16px}
-label{font-weight:bold}
-.small{font-size:13px;color:#657366}
-footer{text-align:center;padding:25px;color:#657366}
+:root{--green:#315b45;--green2:#47765b;--cream:#f7f5ed;--ink:#25342b;--muted:#66736a;--line:#e4e8df;--white:#fff;--gold:#e8c879}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(135deg,#294b39,#47765b);color:white;padding:28px 18px 34px}
+.wrap{max-width:980px;margin:auto}.brand{display:flex;align-items:center;gap:12px}.paw{width:48px;height:48px;border-radius:16px;background:#ffffff20;display:grid;place-items:center;font-size:27px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.08;margin:0}header p{max-width:620px;color:#e5eee7;margin:12px 0 0}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}nav a{color:white;text-decoration:none;border:1px solid #ffffff55;padding:8px 13px;border-radius:999px;font-size:14px}
+main{padding:24px 16px 54px}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch}
+.panel,.card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 6px 22px #24372b0a}
+.hero h2{font-size:27px;line-height:1.2;margin:0 0 10px}.hero p{color:var(--muted);margin:0 0 16px}
+.pill{display:inline-block;background:#edf3ed;color:var(--green);padding:6px 10px;border-radius:999px;font-size:13px;font-weight:650}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:white;border:0;border-radius:12px;padding:12px 17px;font-weight:700;text-decoration:none;cursor:pointer}
+.btn.secondary{background:#edf3ed;color:var(--green)}.btn:focus,input:focus,select:focus,textarea:focus{outline:3px solid #e8c879;outline-offset:2px}
+.section{margin-top:24px}.section h2{font-size:23px;margin:0 0 14px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.service{border:1px solid var(--line);border-radius:15px;padding:16px;background:#fff}.service b{display:block;margin:7px 0 3px}.service p{margin:0;color:var(--muted);font-size:14px}.emoji{font-size:25px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;font-size:14px;font-weight:650;margin-bottom:6px}input,select,textarea{width:100%;padding:12px;border:1px solid #d7ded5;border-radius:11px;background:white;color:var(--ink);font:inherit}textarea{min-height:92px;resize:vertical}.full{grid-column:1/-1}.hint{color:var(--muted);font-size:13px}.checklist{display:grid;grid-template-columns:1fr 1fr;gap:10px}.check{display:flex;gap:9px;align-items:flex-start;font-weight:500}.check input{width:auto;margin-top:5px}
+footer{padding:22px 16px;background:#eaf0e9;color:#526357;text-align:center;font-size:13px}
+.notice{background:#fff8e6;border:1px solid #f0dfad;border-radius:13px;padding:12px 14px;color:#66552d;font-size:13px;margin-top:14px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}form{grid-template-columns:1fr}.full{grid-column:auto}}
+@media(max-width:420px){.services,.checklist{grid-template-columns:1fr}.panel,.card{padding:17px}}
 </style>
 </head>
 <body>
 <header>
-<div style="font-size:42px">🐾</div>
-<h1>Huellas Sanas</h1>
-<p>Cuidados y bienestar para perros</p>
-<p>La Laguna y alrededores · Tenerife</p>
+ <div class="wrap">
+  <div class="brand"><div class="paw">🐾</div><div><h1>Huellas Sanas</h1><div style="font-size:13px;letter-spacing:.08em;color:#dce9df">CUIDADOS CANINOS A DOMICILIO</div></div></div>
+  <p>Atención cercana, respetuosa y personalizada para tu compañero. En La Laguna y alrededores.</p>
+  <nav><a href="#servicios">Servicios</a><a href="#solicitud">Solicitar atención</a><a href="#como">Cómo funciona</a></nav>
+ </div>
 </header>
-<main>
-<section>
-<h2>Bienvenidos</h2>
-<p>Cuidamos de tu perro con cariño, respeto y atención personalizada en su propio hogar.</p>
-<button onclick="document.getElementById('solicitud').scrollIntoView()">Solicitar un servicio</button>
-</section>
-<section>
-<h2>Nuestros servicios</h2>
-<ul>
-<li>Atención y cuidados a domicilio.</li>
-<li>Higiene y limpieza.</li>
-<li>Corte de uñas.</li>
-<li>Limpieza externa de oídos.</li>
-<li>Administración de medicación prescrita, dentro de las competencias permitidas.</li>
-<li>Cuidados auxiliares básicos.</li>
-</ul>
-<p class="small">No sustituimos la atención veterinaria. No realizamos diagnósticos, prescripciones ni actos reservados al veterinario.</p>
-</section>
-<section id="solicitud">
-<h2>Solicitar presupuesto</h2>
-<p>Cuéntanos qué necesita tu perro. Revisaremos tu solicitud y te responderemos personalmente.</p>
-<form id="formulario">
-<label>Tu nombre</label>
-<input name="nombre" required>
-<label>Teléfono de contacto</label>
-<input name="telefono" type="tel" required>
-<label>Correo electrónico (opcional)</label>
-<input name="email" type="email">
-<label>Nombre de tu perro</label>
-<input name="perro" required>
-<label>Servicio que necesitas</label>
-<select name="servicio" required>
-<option value="">Selecciona un servicio</option>
-<option>Atención y cuidados</option>
-<option>Higiene y limpieza</option>
-<option>Corte de uñas</option>
-<option>Limpieza externa de oídos</option>
-<option>Cuidados auxiliares</option>
-<option>Otro</option>
-</select>
-<label>Fecha preferida</label>
-<input name="fecha" type="date">
-<label>Zona o dirección del servicio</label>
-<input name="zona" required>
-<label>Cuéntanos más detalles</label>
-<textarea name="detalles" rows="4"></textarea>
-<button type="submit">Preparar solicitud por correo</button>
-</form>
-<p class="small">La solicitud no confirma una reserva. El servicio queda pendiente de aceptación.</p>
-</section>
-<section>
-<h2>Contacto</h2>
-<p>Correo: manurrlp@gmail.com</p>
-<p>Atención: lunes a sábado, previa confirmación.</p>
-</section>
+<main class="wrap">
+ <section class="hero">
+  <div class="panel">
+   <span class="pill">Cuidado con cariño y responsabilidad</span>
+   <h2 style="margin-top:14px">Su bienestar, nuestra prioridad.</h2>
+   <p>Cuidados auxiliares y atención canina a domicilio, adaptados a las necesidades de cada perro. Cuéntanos qué necesitas y te responderemos con disponibilidad y presupuesto.</p>
+   <a class="btn" href="#solicitud">Pedir presupuesto</a>
+  </div>
+  <div class="card" id="como">
+   <h2 style="font-size:20px;margin:0 0 9px">¿Cómo funciona?</h2>
+   <p style="color:var(--muted);margin:0 0 12px">1. Rellena la solicitud.<br>2. Revisamos tu petición.<br>3. Te contactamos por WhatsApp.<br>4. La cita queda confirmada únicamente cuando la aprobemos contigo.</p>
+   <span class="pill">Las solicitudes no son reservas confirmadas</span>
+  </div>
+ </section>
+
+ <section class="section" id="servicios">
+  <h2>Servicios</h2>
+  <div class="services">
+   <article class="service"><div class="emoji">🧼</div><b>Higiene y cuidado</b><p>Limpieza externa de oídos y cuidados básicos.</p></article>
+   <article class="service"><div class="emoji">✂️</div><b>Corte de uñas</b><p>Revisión y corte cuidadoso de uñas.</p></article>
+   <article class="service"><div class="emoji">🌡️</div><b>Control de temperatura</b><p>Comprobación de temperatura y observación básica.</p></article>
+   <article class="service"><div class="emoji">💊</div><b>Administración prescrita</b><p>Apoyo con medicación únicamente bajo indicación veterinaria.</p></article>
+   <article class="service"><div class="emoji">🐾</div><b>Cuidados auxiliares</b><p>Atención y acompañamiento según las necesidades del perro.</p></article>
+   <article class="service"><div class="emoji">🩹</div><b>Cuidados de heridas</b><p>Limpieza superficial y apoyo siguiendo pautas veterinarias.</p></article>
+  </div>
+ </section>
+
+ <section class="section panel" id="solicitud">
+  <h2>Solicita un servicio</h2>
+  <p class="hint">Completa los datos y se abrirá WhatsApp con tu solicitud preparada. No se confirma ninguna cita automáticamente.</p>
+  <form id="requestForm">
+   <div><label for="owner">Nombre del propietario *</label><input id="owner" required autocomplete="name" placeholder="Tu nombre"></div>
+   <div><label for="phone">Teléfono de contacto *</label><input id="phone" required type="tel" autocomplete="tel" placeholder="Tu teléfono"></div>
+   <div><label for="dog">Nombre del perro *</label><input id="dog" required placeholder="Nombre"></div>
+   <div><label for="breed">Raza o tipo de perro</label><input id="breed" placeholder="Ej. Chihuahua"></div>
+   <div><label for="age">Edad aproximada</label><input id="age" placeholder="Ej. 4 años"></div>
+   <div><label for="area">Zona / localidad *</label><input id="area" required placeholder="Ej. La Laguna"></div>
+   <div class="full"><label>¿Qué servicio necesitas? *</label>
+    <div class="checklist">
+     <label class="check"><input type="checkbox" name="service" value="Corte de uñas"> Corte de uñas</label>
+     <label class="check"><input type="checkbox" name="service" value="Limpieza externa de oídos"> Limpieza externa de oídos</label>
+     <label class="check"><input type="checkbox" name="service" value="Control de temperatura"> Control de temperatura</label>
+     <label class="check"><input type="checkbox" name="service" value="Administración de medicación prescrita"> Administración de medicación prescrita</label>
+     <label class="check"><input type="checkbox" name="service" value="Cuidados auxiliares"> Cuidados auxiliares</label>
+     <label class="check"><input type="checkbox" name="service" value="Cuidado superficial de herida según pauta veterinaria"> Cuidado superficial de herida según pauta veterinaria</label>
+    </div>
+   </div>
+   <div class="full"><label for="details">Cuéntanos qué necesita tu perro</label><textarea id="details" placeholder="Describe brevemente el servicio, indicaciones veterinarias relevantes y disponibilidad..."></textarea></div>
+   <div class="full"><label class="check"><input id="consent" type="checkbox" required> Acepto que Huellas Sanas utilice estos datos para responder a esta solicitud. *</label><p class="hint">No incluyas datos médicos personales. Los datos del perro se utilizarán solo para gestionar la petición.</p></div>
+   <div class="full"><button class="btn" type="submit">Enviar solicitud por WhatsApp</button></div>
+  </form>
+  <div class="notice">Importante: Huellas Sanas ofrece cuidados auxiliares, no diagnósticos ni tratamientos veterinarios. Ante dolor, sangrado, heridas importantes o una urgencia, contacta con tu clínica veterinaria.</div>
+ </section>
 </main>
-<footer>© Huellas Sanas · Cuidados y bienestar para perros</footer>
+<footer><b>Huellas Sanas</b> · La Laguna y alrededores<br>Atención cercana para quienes forman parte de tu familia.</footer>
 <script>
-document.getElementById('formulario').addEventListener('submit',function(e){
-e.preventDefault();
-const d=new FormData(this);
-const asunto=encodeURIComponent('Solicitud de servicio - Huellas Sanas');
-const cuerpo=encodeURIComponent(
-'Nombre: '+d.get('nombre')+
-'\nTeléfono: '+d.get('telefono')+
-'\nCorreo: '+d.get('email')+
-'\nPerro: '+d.get('perro')+
-'\nServicio: '+d.get('servicio')+
-'\nFecha: '+d.get('fecha')+
-'\nZona: '+d.get('zona')+
-'\nDetalles: '+d.get('detalles')
-);
-window.location.href='mailto:manurrlp@gmail.com?subject='+asunto+'&body='+cuerpo;
+/* CONFIGURACIÓN: sustituye el número de ejemplo por el WhatsApp de Huellas Sanas.
+   Escribe el prefijo del país y el número, solo cifras. Ejemplo: 34600111222 */
+const WHATSAPP_NUMBER = "34XXXXXXXXX";
+document.getElementById("requestForm").addEventListener("submit", function(e){
+ e.preventDefault();
+ const selected=[...document.querySelectorAll('input[name="service"]:checked')].map(x=>x.value);
+ if(!selected.length){alert("Selecciona al menos un servicio.");return;}
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=[
+  "Hola, quiero solicitar un servicio de Huellas Sanas.",
+  "Propietario: "+v("owner"),
+  "Teléfono: "+v("phone"),
+  "Perro: "+v("dog"),
+  "Raza: "+(v("breed")||"No indicada"),
+  "Edad: "+(v("age")||"No indicada"),
+  "Zona: "+v("area"),
+  "Servicios: "+selected.join(", "),
+  "Detalles: "+(v("details")||"Sin detalles adicionales"),
+  "Entiendo que esta es una solicitud pendiente de aprobación y no una reserva confirmada."
+ ].join("\n");
+ if(WHATSAPP_NUMBER.includes("X")){alert("La aplicación está preparada. Antes de recibir solicitudes, hay que configurar el número de WhatsApp de Huellas Sanas en el archivo index.html.");return;}
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
 });
 </script>
-</body>
-</html>
+</body></html>
