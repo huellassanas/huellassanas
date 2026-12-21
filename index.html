@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#52765b">
+<title>Huellas Sanas | Cuidados y bienestar para perros</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f7ef;color:#34483a}
+header{background:#52765b;color:white;text-align:center;padding:30px 16px}
+header h1{font-size:30px;margin:8px}
+header p{margin:5px}
+main{max-width:650px;margin:auto;padding:18px}
+section{background:white;padding:19px;margin:16px 0;border-radius:16px;box-shadow:0 2px 9px #00000012}
+h2{color:#52765b}
+button{background:#52765b;color:white;border:0;border-radius:10px;padding:13px 17px;font-size:16px;width:100%;margin-top:8px}
+input,select,textarea{width:100%;padding:12px;margin:7px 0 13px;border:1px solid #ccd5c9;border-radius:8px;font-size:16px}
+label{font-weight:bold}
+.small{font-size:13px;color:#657366}
+footer{text-align:center;padding:25px;color:#657366}
+</style>
+</head>
+<body>
+<header>
+<div style="font-size:42px">🐾</div>
+<h1>Huellas Sanas</h1>
+<p>Cuidados y bienestar para perros</p>
+<p>La Laguna y alrededores · Tenerife</p>
+</header>
+<main>
+<section>
+<h2>Bienvenidos</h2>
+<p>Cuidamos de tu perro con cariño, respeto y atención personalizada en su propio hogar.</p>
+<button onclick="document.getElementById('solicitud').scrollIntoView()">Solicitar un servicio</button>
+</section>
+<section>
+<h2>Nuestros servicios</h2>
+<ul>
+<li>Atención y cuidados a domicilio.</li>
+<li>Higiene y limpieza.</li>
+<li>Corte de uñas.</li>
+<li>Limpieza externa de oídos.</li>
+<li>Administración de medicación prescrita, dentro de las competencias permitidas.</li>
+<li>Cuidados auxiliares básicos.</li>
+</ul>
+<p class="small">No sustituimos la atención veterinaria. No realizamos diagnósticos, prescripciones ni actos reservados al veterinario.</p>
+</section>
+<section id="solicitud">
+<h2>Solicitar presupuesto</h2>
+<p>Cuéntanos qué necesita tu perro. Revisaremos tu solicitud y te responderemos personalmente.</p>
+<form id="formulario">
+<label>Tu nombre</label>
+<input name="nombre" required>
+<label>Teléfono de contacto</label>
+<input name="telefono" type="tel" required>
+<label>Correo electrónico (opcional)</label>
+<input name="email" type="email">
+<label>Nombre de tu perro</label>
+<input name="perro" required>
+<label>Servicio que necesitas</label>
+<select name="servicio" required>
+<option value="">Selecciona un servicio</option>
+<option>Atención y cuidados</option>
+<option>Higiene y limpieza</option>
+<option>Corte de uñas</option>
+<option>Limpieza externa de oídos</option>
+<option>Cuidados auxiliares</option>
+<option>Otro</option>
+</select>
+<label>Fecha preferida</label>
+<input name="fecha" type="date">
+<label>Zona o dirección del servicio</label>
+<input name="zona" required>
+<label>Cuéntanos más detalles</label>
+<textarea name="detalles" rows="4"></textarea>
+<button type="submit">Preparar solicitud por correo</button>
+</form>
+<p class="small">La solicitud no confirma una reserva. El servicio queda pendiente de aceptación.</p>
+</section>
+<section>
+<h2>Contacto</h2>
+<p>Correo: manurrlp@gmail.com</p>
+<p>Atención: lunes a sábado, previa confirmación.</p>
+</section>
+</main>
+<footer>© Huellas Sanas · Cuidados y bienestar para perros</footer>
+<script>
+document.getElementById('formulario').addEventListener('submit',function(e){
+e.preventDefault();
+const d=new FormData(this);
+const asunto=encodeURIComponent('Solicitud de servicio - Huellas Sanas');
+const cuerpo=encodeURIComponent(
+'Nombre: '+d.get('nombre')+
+'\nTeléfono: '+d.get('telefono')+
+'\nCorreo: '+d.get('email')+
+'\nPerro: '+d.get('perro')+
+'\nServicio: '+d.get('servicio')+
+'\nFecha: '+d.get('fecha')+
+'\nZona: '+d.get('zona')+
+'\nDetalles: '+d.get('detalles')
+);
+window.location.href='mailto:manurrlp@gmail.com?subject='+asunto+'&body='+cuerpo;
+});
+</script>
+</body>
+</html>
